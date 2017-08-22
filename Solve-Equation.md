@@ -14,7 +14,7 @@ It is important to note that reverse polish notation is not easy and required a 
 *   [Dream-In-Code .Net Tutorial by Vincent Tam](http://www.dreamincode.net/forums/showtopic35320.htm)
 
 ### Solve Equation Input Properties
-IMAGE
+![Solve Equation](https://github.com/carltoncolter/xrmmanipulationlibrary/raw/master/wiki/Solve%20Equation.png)
 
 ### Solve Equation Output Properties
 
