@@ -1,5 +1,3 @@
-## Solve Equation
-
 The Advanced Math custom workflow is a powerful equation solver that is run inside CRM, allowing CRM administrators to utilize complex equations involving CRM data as variables in their equation and use the resulting value to make decisions in their workflow or be stored back to another object in CRM.  
 
 Utilizing a .Net implementation of reverse polish notation that utilizes lamda expressions to run functions, it can solve complex equations.  
