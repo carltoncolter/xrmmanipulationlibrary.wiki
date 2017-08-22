@@ -1,4 +1,4 @@
-**The following constants are supported by the "[Solve Equation]" workflow:**  
+**The following constants are supported by the [[Solve Equation]] workflow:**  
 
 <table>
 
