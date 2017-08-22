@@ -2,7 +2,7 @@ The Advanced Math custom workflow is a powerful equation solver that is run insi
 
 Utilizing a .Net implementation of reverse polish notation that utilizes lamda expressions to run functions, it can solve complex equations.  
 
-The equation solver supports variables: @a, @b, @c, @d, @e, @f, @g, @h, @i, @x, @y, and @z. The formula can contain these variables as well as multiple [Operators](Solve-Equation:-Operators), [Constants](Solve-Equation:-Constants) and [Functions](Solve-Equation:-Functions).  
+The equation solver supports variables: @a, @b, @c, @d, @e, @f, @g, @h, @i, @x, @y, and @z. The formula can contain these variables as well as multiple [Operators](https://github.com/carltoncolter/xrmmanipulationlibrary/wiki/Solve-Equation:-Operators), [Constants](https://github.com/carltoncolter/xrmmanipulationlibrary/wiki/Solve-Equation:-Constants) and [Functions](https://github.com/carltoncolter/xrmmanipulationlibrary/wiki/Solve-Equation:-Functions).  
 
 Formulas such as: min(3,2,1,5) will work, but if you are putting an equation in one section such as min(3-4-5,2,1,5) then please surround the equation with parenthesis, such as: min((3-4-5),2,1,5).  
 
