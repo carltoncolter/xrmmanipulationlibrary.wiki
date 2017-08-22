@@ -1,4 +1,4 @@
-**The following functions are supported by the "Solve Equation" workflow:**  
+**The following functions are supported by the [[Solve Equation]] workflow:**  
 
 <table>
 
