@@ -2,7 +2,7 @@
 Basic math is very simple; it takes two numbers and a symbol.  The symbol can be either plug (+), minus (-), divide (/), or multiply (*) symbol.
 
 **Basic Math Input Properties**
-![Basic Match Input Properties Image](Basic Math_Basic Math.png)
+![Basic Match Input Properties Image](https://github.com/carltoncolter/xrmmanipulationlibrary/raw/master/wiki/Basic Math.png)
 
 **Basic Math Output Properties**
 * Result
