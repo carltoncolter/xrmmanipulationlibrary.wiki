@@ -9,7 +9,7 @@ The Math Utilities allow for quick calculations and logic based on numerical val
 	* Get the maximum value between two values
 * [Minimum](Minimum) 
 	* Get the minimum value between two values
-* [Equation Solver](Equation Solver) 
+* [Equation Solver](Equation-Solver)
 	* Solves a complex equation such as @a+2*@b/pi
 	* Allows multiple variables to be specified (@a-@h and @x-@z)
 	* _Supports the following mathematical constants:_
