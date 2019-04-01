@@ -2,6 +2,7 @@
 This Workflow Activity allows parses a date.
 
 **Parse Date to Date Input Properties**
+
 ![Parse Date Input Properties Image](https://github.com/carltoncolter/xrmmanipulationlibrary/blob/master/wiki/Parse%20Date.png?raw=true)
 
 **Parse Date to Date Output Properties**
