@@ -1,5 +1,5 @@
-## Calculation Utilities
-The Calculation Utilities allow for quick calculations and logic based on numerical values.
+## Math Utilities
+The Math Utilities allow for quick calculations and logic based on numerical values.
 
 * [Basic Math](Basic-Math)
 	* Such as add, subtract, multiply, divide
