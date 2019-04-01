@@ -1,15 +1,15 @@
 ## Math Utilities
 The Math Utilities allow for quick calculations and logic based on numerical values.
 
-* [Basic Math](Basic-Math)
+* [[Basic Math]]
 	* Such as add, subtract, multiply, divide
-* [Convert Values](Convert-Values)
+* [[Convert Values]]
 	* Such as converting a string to a number
-* [Maximum](Maximum) 
+* [[Maximum]]
 	* Get the maximum value between two values
-* [Minimum](Minimum) 
+* [[Minimum]] 
 	* Get the minimum value between two values
-* [Equation Solver](Equation-Solver)
+* [[Equation Solver]]
 	* Solves a complex equation such as @a+2*@b/pi
 	* Allows multiple variables to be specified (@a-@h and @x-@z)
 	* _Supports the following mathematical constants:_
