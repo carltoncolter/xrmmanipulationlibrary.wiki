@@ -1,8 +1,8 @@
-## Maximum
+## Math: Maximum
 Maximum takes two parameters and returns the highest value.
 
 **Maximum Input Properties**
-![Maximum Input Properties Image](https://github.com/carltoncolter/xrmmanipulationlibrary/raw/master/wiki/Maximum_Maximum.png)
+![Maximum Input Properties Image](https://github.com/carltoncolter/xrmmanipulationlibrary/raw/master/wiki/Maximum.png)
 
 **Maximum Output Properties**
 * Result
