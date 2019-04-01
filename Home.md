@@ -10,4 +10,4 @@ The XRM Manipulation Library, previously the CRM Manipulation Library, is a set 
   * [Dates](Dates)
   * [XRM](XRM)
 * Equation Library
-* Plugins
+* [Plugins](Plugins)
