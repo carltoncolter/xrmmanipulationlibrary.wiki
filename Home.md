@@ -5,9 +5,9 @@ The XRM Manipulation Library, previously the CRM Manipulation Library, is a set 
 "Microsoft Dynamics CRM’s built in workflow engine is pretty powerful, as anyone who’s worked with it for a while is aware. However, in our experience, a good customer quickly comes up with requirements that go beyond it’s built in capabilities, requiring custom activities. Engage is used to writing some basic activities to handle common problems, but now thanks the Carlton Colter of Microsoft, there’s a robust library of basic workflow activities up on codeplex for all CRM customers and partners."  --Andrew Swerlick, Engage
 
 * Manipulation Library Workflow
-** [Math]
-** [Strings]
-** [Dates]
-** [XRM] 
+* * [Math](Math)
+* * [Strings](Strings)
+* * [Dates](Dates)
+* * [XRM](XRM)
 * Equation Library
 * Plugins
