@@ -1,4 +1,4 @@
-## Basic Math
+## Math: Basic Math
 Basic math is very simple; it takes two numbers and a symbol.  The symbol can be either plug (+), minus (-), divide (/), or multiply (*) symbol.
 
 **Basic Math Input Properties**
